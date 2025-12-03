@@ -1,14 +1,14 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
-    "twitterHandle": "",
+    "name": "Zeyd Consult",
+    "tagline": "Biznesingiz uchun ishonchli buxgalteriya outsourcing hamkori",
+    "description": "Zeyd Consult — buxgalteriya hisobi, soliq hisobotlari, moliyaviy maslahat va hujjatlarni tiklash bo'yicha professional outsourcing xizmati. Siz biznesga e'tibor qarating, hisob-kitobni bizga ishonib topshiring.",
+    "ogImage": "/hero.png",
+    "twitterHandle": "@zeydconsult",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "info@zeydconsult.uz",
+      "company": "Zeyd Consult",
+      "address": "Toshkent, O'zbekiston"
     },
     "legal": {
       "privacyPolicy": "/privacy",
@@ -16,6 +16,6 @@
     }
   },
   "theme": {
-    "defaultTheme": "dark"
+    "defaultTheme": "light"
   }
 }
